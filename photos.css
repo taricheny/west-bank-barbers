@@ -1,0 +1,9 @@
+#gallery{display:block;border-bottom:1px solid;padding-bottom:4vw}.galleryhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px;gap:12px}.galleryhead h2{margin:0}#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vw}.tile{background:none;color:inherit;font:1.45rem Bank;text-transform:uppercase;text-align:left;padding:0;width:100%;overflow-wrap:anywhere;min-width:0}.tile img,#view{width:100%;display:block;aspect-ratio:1;object-fit:cover;margin-bottom:12px}.tile:hover img{filter:brightness(.85)}#view{max-height:48vh;width:auto;max-width:100%;margin:16px auto}#photoModal{width:min(94vw,600px)}#photoName{overflow-wrap:anywhere}#barbers .team>div{min-width:0}.toggle{display:none}
+@media(max-width:800px){
+#grid{grid-template-columns:1fr 1fr;gap:22px 14px}
+#gallery{padding-bottom:42px}.tile{font-size:1.2rem}.galleryhead h2{font-size:2.8rem}
+header{position:relative}.toggle{display:block;background:transparent;font:bold 1rem Arial;color:inherit;padding:10px 5px}
+nav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;background:#f6f3ea;left:0;right:0;padding:12px 6%;gap:0;border-block:1px solid;z-index:2}
+nav a{padding:12px 0}
+}
+@media(max-width:390px){.brand{font-size:1.04rem}header .btn{padding:10px}.actions{flex-wrap:wrap}}
